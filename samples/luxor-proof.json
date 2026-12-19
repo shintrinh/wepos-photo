@@ -1,0 +1,36 @@
+{
+  "source": "luxor",
+  "product": "wepos-photo",
+  "ranAt": "2026-12-18T13:58:44.767Z",
+  "sessionId": "01a28972-af3e-7808-9ec5-081003048c8b",
+  "exitCode": 0,
+  "latencyMs": 2161,
+  "liveUrl": "https://wepos-photo.rosavo.workers.dev",
+  "result": {
+    "parsedItems": 10,
+    "firstItem": {
+      "name": "Coca-Cola lon 330ml",
+      "unit": "thùng",
+      "qty": 5,
+      "costPrice": 185000
+    },
+    "totalCostVnd": 9437000,
+    "totalSuggestedSellVnd": 11355500,
+    "health": {
+      "ok": true,
+      "app": "wepos-photo",
+      "vision": "mock"
+    },
+    "extractSampleMode": "sample",
+    "extractSampleItems": 10,
+    "extractTextMode": "text",
+    "extractTextItems": 10
+  },
+  "vmOutputTail": [
+    "",
+    "live-health-status: 000",
+    "live-health: unreachable from sandbox",
+    "wepos-photo-proof",
+    "Linux 6.18.67"
+  ]
+}
